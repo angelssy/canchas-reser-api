@@ -9,7 +9,7 @@
     "descripcion": "Cancha de 11 jugadores, césped natural.",
     "ubicacion": "Av. Siempre Viva 123, Santiago",
     "precioHora": 15000,
-    "imagen": "futbol"
+    "imagen": "https://www.notigape.com/thumburl/thumbnail/900x506/outbound/uploads/photos/QmGNETlGRiCSC8BvVndy.jpg"
   },
   {
     "id": 2,
@@ -21,7 +21,7 @@
     "descripcion": "Una Cancha diseñado para albergar los torneos más exigentes y ofrecer una experiencia inolvidable tanto para atletas como para espectadores.",
     "ubicacion": "Calle Principal 456, Puente Alto",
     "precioHora": 10000,
-    "imagen": "voley"
+    "imagen": "https://voleibol.fashion.blog/wp-content/uploads/2019/02/images-14.jpg"
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     "descripcion": "Cancha de nivel profesional diseñado para el alto rendimiento. Con su diseño moderno y colores vibrantes, esta cancha no solo ofrece una superficie de juego excepcional, sino que también crea un ambiente vibrante y energético para jugadores y espectadores..",
     "ubicacion": "Av. Deportes 789, Santiago",
     "precioHora": 12000,
-    "imagen": "tenis"
+    "imagen": "https://www.qualitysportinstalacionesdeportivas.com/wp-content/uploads/2019/09/Tipos-de-pistas-de-tenis-1.jpg"
   },
   {
     "id": 4,
@@ -45,6 +45,6 @@
     "descripcion": "Cancha sintética, ideal para entrenamientos.",
     "ubicacion": "Av. Deportes 789, Santiago",
     "precioHora": 12000,
-    "imagen": "basquet"
+    "imagen": "https://static.pistaenjuego.ovh/wp-content/uploads/2012/12/basket32-1024x768.jpg"
   }
 ]
